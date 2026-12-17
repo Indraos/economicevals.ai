@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economic Evaluations, ICLR 2027 Workshop</title>
+<meta name="description" content="Building a measurement science for economically relevant tasks. A workshop at ICLR 2027 in San Francisco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400..600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#call">Call for papers</a>
+  <a href="#dates">Dates</a>
+  <a href="#speakers">Speakers</a>
+  <a href="#schedule">Schedule</a>
+  <a href="#organizers">Organizers</a>
+</nav>
+
+<header>
+  <div class="disc" aria-hidden="true"></div>
+  <h1>economic evaluations</h1>
+  <p class="lead">Building a measurement science for economically relevant tasks.</p>
+  <p class="where">Workshop at <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a><br>San Francisco, April 29 or 30, 2027</p>
+</header>
+
+<main>
+
+<section id="about">
+  <h2>about</h2>
+  <div>
+    <p>AI systems increasingly take on economically relevant work, and evaluations try to measure how well they do it. Benchmark scores, however, do not translate straightforwardly into claims about productivity in deployment.</p>
+    <p>Evaluations meant to support economic claims face distinctive measurement problems. Tasks are long, so reliability across repeated runs and compounding errors matter. Success is hard to observe, and depends on whether practitioners accept the work and on what errors and verification cost. Available data capture only part of the breadth of real-world work.</p>
+    <p>This workshop brings together machine learning researchers, economists, and human–computer interaction researchers to work on these problems. The program follows an economic claim from start to finish: what counts as success, how an evaluation is designed to measure it, and which data connect it to real use.</p>
+  </div>
+</section>
+
+<section id="call">
+  <h2>call for papers</h2>
+  <div>
+    <p>We invite methodological, benchmark, and empirical papers of up to four pages, excluding references and appendices. There is one track, for short papers, and it is non-archival. Ongoing and unpublished work is encouraged, including modest experiments and reanalyses that would benefit from feedback.</p>
+    <p>We particularly welcome negative findings, replications, and studies showing where economic interpretations of benchmark results fail.</p>
+
+    <h3>Topics</h3>
+    <dl>
+      <dt>Constructs of economic success</dt>
+      <dd>Instruments, measurement, and construct validity; econometric methods; worker judgment and its limitations; human baselines; aggregating outcomes into workflows.</dd>
+      <dt>Evaluation with repeated interaction</dt>
+      <dd>Cost-aware elicitation; consistency across repeated runs; compounding errors in extended tasks; inference, supervision, and verification costs; tradeoffs between error and verification costs in human–AI workflows and autonomous systems.</dd>
+      <dt>Concrete evaluation designs</dt>
+      <dd>Construction and validation of economic evaluations; task selection and sampling; human and system baselines; scoring; design choices, assumptions, and limitations of specific benchmarks.</dd>
+      <dt>Usage data and its use</dt>
+      <dd>Inferring tasks from usage data; validating inference procedures and classifiers; distribution shift from public logs such as WildChat to real usage; building economic evaluations from usage data.</dd>
+    </dl>
+
+    <h3>Submission</h3>
+    <p>Submissions and double-blind review run through <a href="https://openreview.net/">OpenReview</a>. The submission portal is not open yet.</p>
+    <p>Papers are assessed on construct clarity, validation design, economic relevance, statistical rigor, deployment realism, limitations, and reproducibility. Papers on established benchmarks should contribute new analysis, limitations, or proposed validation tests. Papers using proprietary data should describe the measurement procedure and its limitations and, where feasible, supply public tasks, code, aggregates, or synthetic examples.</p>
+
+    <h3>Presentation</h3>
+    <p>Accepted papers are presented as posters or contributed talks. Talks are reserved for unpublished work, and two talk slots are reserved for first authors who have not previously published at ICLR. Work already published at an archival venue, including the ICLR 2027 main track, is eligible for a poster only. Authors must disclose prior publication at submission.</p>
+
+    <h3>Use of AI</h3>
+    <p>Submissions must be primarily human-authored. AI assistance is permitted; AI-generated papers are not accepted. Human reviewers are responsible for all assessments and decisions.</p>
+
+    <h3>Conflicts of interest</h3>
+    <p>Organizers and reviewers do not handle submissions from their own institutions, colleagues, recent co-authors, or advisees. An organizer without a conflict manages each such decision.</p>
+  </div>
+</section>
+
+<section id="dates">
+  <h2>dates</h2>
+  <div>
+    <table>
+      <tr><th scope="row">February 1, 2027</th><td>Submission deadline</td></tr>
+      <tr><th scope="row">February 24, 2027</th><td>Decisions sent to authors</td></tr>
+      <tr><th scope="row">February 26, 2027</th><td>Accepted papers public on OpenReview</td></tr>
+      <tr><th scope="row">April 14, 2027</th><td>Complete program</td></tr>
+      <tr><th scope="row">April 29 or 30, 2027</th><td>Workshop in San Francisco</td></tr>
+    </table>
+    <p>Deadlines are at 11:59 p.m. anywhere on Earth.</p>
+  </div>
+</section>
+
+<section id="speakers">
+  <h2>speakers</h2>
+  <div>
+    <h3>Keynotes</h3>
+    <ul class="people">
+      <li><b>Erik Brynjolfsson</b> Stanford University<br>An economic perspective on AI evaluation</li>
+      <li><b>Sanmi Koyejo</b> Stanford University<br>A measurement-science perspective on AI evaluation</li>
+    </ul>
+    <h3>Invited talks</h3>
+    <ul class="people">
+      <li><b>Ronnie Chatterji</b> OpenAI</li>
+      <li><b>Qian Yang</b> Cornell University</li>
+      <li><b>Lukas Petersson</b> Andon Labs<br><a href="https://arxiv.org/abs/2502.15840">Vending-Bench</a></li>
+      <li><b>Sayash Kapoor</b> UC Berkeley<br><a href="https://arxiv.org/abs/2605.20520">CRUX</a></li>
+      <li><b>Abhishek Nagaraj</b> UC Berkeley<br><a href="https://arxiv.org/abs/2608.18554">CentaurBench</a></li>
+      <li><b>Mantas Mazeika</b> Center for AI Safety<br><a href="https://arxiv.org/abs/2510.26787">Remote Labor Index</a></li>
+      <li><b>Drew Johnston</b> OpenAI</li>
+      <li><b>Zoë Hitzig</b> Anthropic</li>
+    </ul>
+  </div>
+</section>
+
+<section id="schedule">
+  <h2>schedule</h2>
+  <div>
+    <table>
+      <tr><th scope="row">09:00</th><td>Opening</td></tr>
+      <tr><th scope="row">09:15</th><td><b>Keynotes</b><br>Erik Brynjolfsson, Sanmi Koyejo</td></tr>
+      <tr><th scope="row">10:15</th><td>Coffee and posters</td></tr>
+      <tr><th scope="row">11:00</th><td><b>Measurement science of economically relevant tasks</b><br>Ronnie Chatterji, Qian Yang, contributed talks, and a panel</td></tr>
+      <tr><th scope="row">12:15</th><td>Lunch</td></tr>
+      <tr><th scope="row">13:00</th><td><b>Designing economic evaluations</b><br>Lukas Petersson, Sayash Kapoor, Abhishek Nagaraj, Mantas Mazeika, and contributed talks</td></tr>
+      <tr><th scope="row">14:30</th><td>Coffee and posters</td></tr>
+      <tr><th scope="row">15:15</th><td><b>Datasets for economically relevant evaluation</b><br>Drew Johnston, Zoë Hitzig, contributed talks, and a panel</td></tr>
+      <tr><th scope="row">16:45</th><td>Closing, until 17:00</td></tr>
+    </table>
+    <p>The schedule is tentative. All times are Pacific Time.</p>
+    <p>The workshop is in person. Talks will be streamed and recorded through the ICLR virtual platform where available, and remote participants can put questions to speakers through a moderated online channel. Authors who cannot attend because of exceptional circumstances, such as visa problems, can have their poster displayed or send a recorded talk.</p>
+  </div>
+</section>
+
+<section id="organizers">
+  <h2>organizers</h2>
+  <div>
+    <ul class="people">
+      <li><b>Andreas Haupt</b> Harvard University<br>Preference learning and reinforcement learning, with methods from the behavioral and computational sciences</li>
+      <li><b>Christopher Ong</b> OpenAI<br>Economic impacts of language models and the measurement of recursive self-improvement</li>
+      <li><b>Valerie Chen</b> Stanford University<br>AI systems that collaborate effectively with people</li>
+      <li><b>Judy Hanwen Shen</b> Anthropic<br>Human–AI collaboration and the societal impacts of advanced AI</li>
+      <li><b>Neil C. Thompson</b> MIT FutureTech and CSAIL<br>Economics and trajectory of computing and AI</li>
+      <li><b>Rishi Bommasani</b> Stanford University<br>Societal and economic impact of foundation models</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
